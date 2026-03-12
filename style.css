@@ -1,0 +1,84 @@
+html, body{
+    width: 100%;
+    height: 100%;
+}
+body{
+    margin: 0;
+    background-color: #FF0505;
+    min-height: 100vh;
+}
+header{
+    background-color: #D91F1F;
+    color: aliceblue;
+    font-size: 20px;
+    font-family: cursive;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+.about{
+    background-color: #FF0505;
+    color: rgb(255, 252, 252);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+.logo-name{
+    font-size: 24px;
+    font-family: monospace;
+}
+.button-menu{
+    background-color: aqua;
+    color: black;
+    border-radius: 20%;
+    width: 200px;
+    height: 50px;
+    font-size: 30px;
+    margin-top: 150px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+p{
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.motto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: azure;
+      text-align: center;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-size: 20px;
+      background-image: url("silksongphoto.jpg");
+      background-size: cover;
+      background-position: center;
+}
+.name{
+    background-color: #C72023;
+    text-align: center;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.nice{
+    font-size: 50px;
+}
+.nike{
+    font-size: 36px;
+}
+.create{
+    color: azure;
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 10px;
+    gap: 50px;
+    box-sizing: border-box;
+}
+@media (max-width:600px:){
+.menu{display: none;}
+.adapt-menu{display: block;}
+}
